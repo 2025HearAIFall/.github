@@ -7,6 +7,13 @@ HandBridge는 수어를 사용하는 사람과 음성으로 말하는 사람이 
 
 [웹 통합 코드와 실행 안내](https://github.com/2025HearAIFall/Model_pipeline) · [수어 입력 예시 영상](https://github.com/2025HearAIFall/DeepLearning/tree/main/mediapipe/%20시연%20자료) · [1학기 저장소](https://github.com/2025HearAI)
 
+## HandBridge 시연 영상
+
+**1분 39초 · 무음**<br>
+38초부터 두 사용자의 채팅 화면이 나란히 보입니다. 한 사람이 음성으로 “무엇을 도와드릴까요?”라고 묻고, 상대방이 수어로 “영수증”이라고 답합니다.
+
+https://github.com/user-attachments/assets/7e5eefe8-fbbe-41e0-b1f4-fdf3519a6542
+
 ## 한 문장이 채팅창에 도착하기까지
 
 ```mermaid
